@@ -1,0 +1,6 @@
+date,run,version,passed,total,pass_rate_percent
+2026-12-19,run1 baseline,v1,10,25,40.0
+2026-12-19,run1 baseline,v2,25,25,100.0
+2026-12-19,run2 new inputs plus v3,v1,13,25,52.0
+2026-12-19,run2 new inputs plus v3,v2,25,25,100.0
+2026-12-19,run2 new inputs plus v3,v3,19,25,76.0
